@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .category-buttons {
+      display: flex;
+      justify-content: center;
+      margin: 30px 0;
+      gap: 15px;
+    }
+
+    .category-buttons button {
+      background: #fff;
+      color: #000;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .category-buttons button:hover {
+      background: #ccc;
+    }
+
+    .catalog-section {
+      display: none;
+    }
+
+    .catalog-section.active {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .item {
+      background: #222;
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .item img:hover {
+      transform: scale(1.05);
+    }
+
+    .item-description {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .item-price {
+      margin-top: 5px;
+      color: #0f0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body style="background: #111; color: white;">
+
+
+
+<h1 style="text-align:center;">Каталог</h1>
+
+<div class="category-buttons">
+  <button onclick="showCategory('shoes')">Обувь</button>
+  <button onclick="showCategory('jackets')">Куртки</button>
+  <button onclick="showCategory('pants')">Штаны</button>
+</div>
+
+<!-- Обувь -->
+<section class="catalog-section active" id="shoes">
+  <div class="item">
+    <a href="product1.html"><img src="1.jpg" alt="Обувь 1"></a>
+    <div class="item-description">Demonics Platform Sneakers — массивные кроссовки с цепями.</div>
+    <div class="item-price">$980</div>
+  </div>
+  <div class="item">
+    <a href="item2.html"><img src="AW24-OBU0IO-99X_F2.jpg" alt="Обувь 2"></a>
+    <div class="item-description">Cyberpunk Tactical Boots с металлическими вставками.</div>
+    <div class="item-price">$1250</div>
+  </div>
+  <div class="item">
+    <a href="item3.html"><img src="botinki-rick-owens-x-dr-martens-1460-bex-sole-boot-dw21s6807-9001-4.jpeg" alt="Обувь 3"></a>
+    <div class="item-description">Dr. Martens X Chaos с необычной шнуровкой.</div>
+    <div class="item-price">$780</div>
+  </div>
+  <div class="item">
+    <a href="item4.html"><img src="135279865-3.jpg" alt="Обувь 4"></a>
+    <div class="item-description">High-Top Avant-Garde Sneakers в минималистичном стиле.</div>
+    <div class="item-price">$690</div>
+  </div>
+  <div class="item">
+    <a href="item5.html"><img src="1710426692_krasavica-info-ure4-p-rik-ouens-obuv-53.jpg" alt="Обувь 5"></a>
+    <div class="item-description">Converse Retro Punk Edition с усиленной платформой.</div>
+    <div class="item-price">$580</div>
+  </div>
+</section>
+
+<!-- Куртки -->
+<section class="catalog-section" id="jackets">
+  <div class="item">
+    <a href="jacket1.html"><img src="11.jpg" alt="Куртка 1"></a>
+    <div class="item-description">Oversized Bomber X — объемная и стильная бомбер-куртка.</div>
+    <div class="item-price">$1150</div>
+  </div>
+  <div class="item">
+    <a href="jacket2.html"><img src="21.jpg" alt="Куртка 2"></a>
+    <div class="item-description">Distressed Techwear Jacket с необработанными краями.</div>
+    <div class="item-price">$1390</div>
+  </div>
+  <div class="item">
+    <a href="jacket3.html"><img src="31.jpg" alt="Куртка 3"></a>
+    <div class="item-description">Yin-Yang Puffer Fusion с уникальным дизайном Инь-Ян.</div>
+    <div class="item-price">$1690</div>
+  </div>
+  <div class="item">
+    <a href="jacket4.html"><img src="S47e963be355c4ad2b66ce17a92ce73bdS.jpg_480x480.jpg" alt="Куртка 4"></a>
+    <div class="item-description">Metallic Storm Jacket с глянцевым эффектом.</div>
+    <div class="item-price">$980</div>
+  </div>
+  <div class="item">
+    <a href="jacket5.html"><img src="S9f12239007004c8e984cada57e7979f3c.jpg_480x480.jpg" alt="Куртка 5"></a>
+    <div class="item-description">Fur-Lined Tactical Coat с меховой подкладкой.</div>
+    <div class="item-price">$1250</div>
+  </div>
+</section>
+
+<!-- Штаны -->
+<section class="catalog-section" id="pants">
+  <div class="item">
+    <a href="pants1.html"><img src="600x0_gssvzcbdmsjzxxqt_jpg_0c02.jpg" alt="Штаны 1"></a>
+    <div class="item-description">Grunge Star Denim с вышивкой звезды.</div>
+    <div class="item-price">$890</div>
+  </div>
+  <div class="item">
+    <a href="pants2.html"><img src="56ffd9130795ca82ec909bff844b6388.jpg" alt="Штаны 2"></a>
+    <div class="item-description">Cyber Goth Rave Pants с цепями и деталями.</div>
+    <div class="item-price">$1320</div>
+  </div>
+  <div class="item">
+    <a href="pants3.html"><img src="S3b71928d1c784adc988800f5fb1265e64.jpg_480x480.jpg" alt="Штаны 3"></a>
+    <div class="item-description">Tribal Stitch Jeans с белой вышивкой.</div>
+    <div class="item-price">$740</div>
+  </div>
+  <div class="item">
+    <a href="pants4.html"><img src="21321.jpg" alt="Штаны 4"></a>
+    <div class="item-description">Shredder Punk Jeans с прорезями и клепками.</div>
+    <div class="item-price">$1190</div>
+  </div>
+  <div class="item">
+    <a href="pants5.html"><img src="techwear-gothic-transformer-cargohose-fuga-studios-666.jpg" alt="Штаны 5"></a>
+    <div class="item-description">Dystopian Utility Pants с множеством карманов.</div>
+    <div class="item-price">$1780</div>
+  </div>
+</section>
+
+<script>
+  function showCategory(id) {
+    const sections = document.querySelectorAll('.catalog-section');
+    sections.forEach(section => {
+      section.classList.remove('active');
+    });
+    document.getElementById(id).classList.add('active');
+  }
+
+  // Меню
+  document.getElementById("menuToggle").addEventListener("click", function () {
+    const dropdown = document.getElementById("dropdownMenu");
+    dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+  });
+</script>
+
+</body>
+</html>
+<header>
+  <!-- 🔘 Кнопка с логотипом -->
+  <a href="index.html" class="logo-btn">
+    <img src="Logo.png" alt="Laksov" />
+  </a>
+
+  <!-- Навигация -->
+  <div class="nav">
+    <a href="index.html" class="nav-btn">Главная</a>
+    <a href="catalog.html" class="nav-btn">Каталог</a>
+    <a href="about.html" class="nav-btn">О нас</a>
+  </div>
+
+  <!-- Часы -->
+  <div class="clock" id="clock"></div>
+</header>
+

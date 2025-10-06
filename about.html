@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>О нас</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+      font-family: sans-serif;
+      padding: 40px;
+      margin: 0;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .about-image {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 0 30px rgba(255,255,255,0.15);
+      background-color: #000;
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+      font-size: 17px;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+
+    .back-button {
+      display: block;
+      width: fit-content;
+      margin: 40px auto 0;
+      background: white;
+      color: black;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .back-button:hover {
+      background: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Наша история</h1>
+
+  <div class="about-container">
+    <img src="istockphoto-187600592-612x612.jpg"  class="about-image">
+    
+    <div class="about-text">
+      <p>
+        Наш путь начался в тени городских улиц — где стиль стал вызовом, а одежда обрела смысл. Мы не следуем трендам. Мы их уничтожаем, чтобы создать что-то своё.
+      </p>
+      <p>
+        Сначала это были эксперименты — старые ткани, железо, цепи, вручную сшитые элементы. Каждый образ — как броня. Каждое изделие — как история.
+      </p>
+      <p>
+        Сейчас мы — сообщество. Те, кто не боится выделяться. Мы создаём вещи для тех, кто видит в моде оружие и искусство.
+      </p>
+    </div>
+
+    <img src="1646668795_1-abrakadabra-fun-p-pauk-na-chernom-fone-2.jpg" class="about-image">
+  </div>
+
+  <a class="back-button" href="index.html">Назад на главную</a>
+
+</body>
+</html>
+<header>
+  <!-- 🔘 Кнопка с логотипом -->
+  <a href="index.html" class="logo-btn">
+    <img src="Logo.png" alt="Laksov" />
+  </a>
+
+  <!-- Навигация -->
+  <div class="nav">
+    <a href="index.html" class="nav-btn">Главная</a>
+    <a href="catalog.html" class="nav-btn">Каталог</a>
+    <a href="about.html" class="nav-btn">О нас</a>
+  </div>
+
+  <!-- Часы -->
+  <div class="clock" id="clock"></div>
+</header>
+

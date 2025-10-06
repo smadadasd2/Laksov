@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Laksov — Готический магазин</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <!-- 🔘 Кнопка с логотипом -->
+    <a href="index.html" class="logo-btn">
+      <img src="Logo.png" alt="Laksov" />
+    </a>
+
+    <!-- Навигация -->
+    <div class="nav">
+      <a href="index.html" class="nav-btn">Главная</a>
+      <a href="catalog.html" class="nav-btn">Каталог</a>
+      <a href="about.html" class="nav-btn">О нас</a>
+    </div>
+
+    <!-- Пользователь и корзина -->
+    <div class="user-cart">
+      <button class="user-btn" id="userBtn">Войти</button>
+      <button class="cart-btn" id="cartBtn">Корзина (<span id="cartCount">0</span>)</button>
+    </div>
+
+    <!-- Часы -->
+    <div class="clock" id="clock" aria-live="polite"></div>
+  </header>
+
+  <!-- Готическое лого -->
+  <div class="logo-wrapper">
+    <img src="Logo.png" alt="Laksov Logo" class="logo-hero"/>
+  </div>
+
+  <!-- Слайдер -->
+  <section class="slider" aria-label="Главный слайдер">
+    <div class="slides" id="slides">
+      <div class="slide">
+        <img src="982a9bd9809067641382bc32c3f1a873.jpg" alt="Слайд — ботинки" data-fallback="https://picsum.photos/id/1011/900/500" />
+      </div>
+      <div class="slide">
+        <img src="94d31436dfc73fcf93058089f69ffd96.jpg" alt="Слайд — куртка" data-fallback="https://picsum.photos/id/1015/900/500" />
+      </div>
+      <div class="slide">
+        <img src="0941697ad2d76925f6fe10e43eae85ec.jpg" alt="Слайд 3" data-fallback="https://picsum.photos/id/1019/900/500" />
+      </div>
+    </div>
+
+    <button class="prev" aria-label="Предыдущий слайд">&#10094;</button>
+    <button class="next" aria-label="Следующий слайд">&#10095;</button>
+
+    <div class="dots" id="dots" aria-hidden="false"></div>
+  </section>
+
+<!-- Медиа-раздел -->
+<section class="video-section">
+  <h2>Наша философия в движении</h2>
+  <div class="video-container">
+    <div class="video-placeholder">
+      <div class="placeholder-icon">🎭</div>
+      <h3>Скоро здесь появится наше видео</h3>
+      <p>Мы готовим для вас эксклюзивный контент о готической эстетике Laksov</p>
+      <div class="placeholder-features">
+        <div class="feature">
+          <span class="feature-icon">⚡</span>
+          <span>Эксклюзивные материалы</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🎬</span>
+          <span>Профессиональные съемки</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">👁️</span>
+          <span>Уникальный визуал</span>
+        </div>
+      </div>
+    </div>
+    <div class="video-description">
+      <p>Погрузитесь в мир готической эстетики Laksov. Наше видео расскажет о философии бренда и процессе создания уникальных изделий.</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Витрина -->
+  <section class="shoes-showcase">
+    <div class="shoe" data-id="1" data-name="Ботинки готические" data-price="12990">
+      <img src="botinki-rick-owens-x-dr-martens-1460-bex-sole-boot-dw21s6807-9001-4.jpeg" alt="Модель 1" />
+      <p>Модель 1: Ботинки</p>
+      <p class="price">12 990 ₽</p>
+      <button class="add-to-cart">В корзину</button>
+    </div>
+    <div class="shoe" data-id="2" data-name="Куртка готическая" data-price="18990">
+      <img src="opium-arachnid-bomber-jacket-black-s-fuga-studios-667.jpg" alt="Модель 2" />
+      <p>Модель 2: Куртки</p>
+      <p class="price">18 990 ₽</p>
+      <button class="add-to-cart">В корзину</button>
+    </div>
+    <div class="shoe" data-id="3" data-name="Штаны готические" data-price="8990">
+      <img src="-464042536_310_430.jpg" alt="Модель 3" />
+      <p>Модель 3: Штаны</p>
+      <p class="price">8 990 ₽</p>
+      <button class="add-to-cart">В корзину</button>
+    </div>
+  </section>
+
+  <!-- 📝 Отзывы (в самом низу) -->
+  <section class="reviews">
+    <h2>Отзывы покупателей</h2>
+    <div class="review">
+      <p class="review-text">"Ботинки просто бомба! Качество кожи на высоте, подошли идеально."</p>
+      <p class="review-author">— Иван П.</p>
+      <p class="stars">★★★★★</p>
+      
+    </div>
+
+    <!-- Остальные отзывы остаются без изменений -->
+    <!-- ... -->
+  </section>
+
+  <!-- Модальное окно входа/регистрации -->
+  <div id="authModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="auth-tabs">
+        <button class="tab-btn active" data-tab="login">Вход</button>
+        <button class="tab-btn" data-tab="register">Регистрация</button>
+      </div>
+      
+      
+      <form id="loginForm" class="auth-form active">
+        <h3>Вход в аккаунт</h3>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Пароль" required>
+        <button type="submit">Войти</button>
+        <p class="auth-link">Нет аккаунта? <a href="#" id="showRegister">Зарегистрироваться</a></p>
+      </form>
+      
+      <form id="registerForm" class="auth-form">
+        <h3>Регистрация</h3>
+        <input type="text" placeholder="Имя" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Пароль" required>
+        <input type="password" placeholder="Подтвердите пароль" required>
+        <button type="submit">Зарегистрироваться</button>
+        <p class="auth-link">Уже есть аккаунт? <a href="#" id="showLogin">Войти</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Модальное окно корзины -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content cart-modal">
+      <span class="close">&times;</span>
+      <h2>Ваша корзина</h2>
+      <div id="cartItems" class="cart-items">
+        <!-- Товары будут добавляться динамически -->
+      </div>
+      <div class="cart-total">
+        <p>Итого: <span id="cartTotal">0</span> ₽</p>
+        <button id="checkoutBtn" class="checkout-btn">Оформить заказ</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
